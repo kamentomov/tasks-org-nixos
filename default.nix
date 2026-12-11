@@ -7,7 +7,10 @@ let
   app = pkgs.appimageTools.wrapType2 {
     pname = "tasks-org";
     version = "local";
-    src = ./tasks-org-linux-x86_64.AppImage;
+    src = pkgs.fetchurl {
+      url = "https://update.tasks.org/tasks-org-linux-x86_64.AppImage";
+      hash = "sha256-Q77SHG1V7/TLCvhtvLABFd0hvQInC9TQtaLfIf0bgM0=";
+    };
     extraPkgs = p: with p; [ libX11 libXext libXi libXrender libXtst libXrandr fontconfig freetype ];
   };
   broker = pkgs.writeShellScript "tasks-browser-broker" ''
