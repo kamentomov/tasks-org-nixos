@@ -1,5 +1,5 @@
 {
-  description = "Tasks.org desktop application";
+  description = "Isolated Tasks.org desktop application";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
@@ -17,6 +17,7 @@
       apps.${system}.default = {
         type = "app";
         program = "${package}/bin/tasks-org";
+        meta.description = "Run Tasks.org in an isolated Bubblewrap environment.";
       };
     };
 }
