@@ -1,5 +1,5 @@
 {
-  description = "Isolated Tasks.org desktop application";
+  description = "Tasks.org desktop application";
 
   inputs.nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
 
